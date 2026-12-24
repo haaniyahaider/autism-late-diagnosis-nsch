@@ -27,3 +27,7 @@ The study shows that females experience a greater frequency of delays in diagnos
 
 One thing they didn’t show:
 How the conditions of the households affected the delay in diagnosis of autism
+
+Changes to the plan
+
+14 Dec 2026: Before running the 2025 test, I added a fourth model using only age, sex and family factors, to separate the effect of family factors from co-occurring conditions.
