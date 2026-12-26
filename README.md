@@ -4,3 +4,6 @@ An early autism diagnosis helps children receive the support they need sooner. T
 
 Download: 
 https://github.com/haaniyahaider/autism-late-diagnosis-nsch/blob/main/Factors%20associated%20with%20late%20autism%20diagnosis%20in%20children%20haaniya%20sajeel%20Dec2026.pdf
+
+DOI: 
+https://doi.org/10.5281/zenodo.25660761
